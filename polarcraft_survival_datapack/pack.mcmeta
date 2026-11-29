@@ -1,7 +1,7 @@
 {
 	"pack": {
         "pack_format": 121.0,
-        "min_format": 88.0,
+        "min_format": 121.0,
         "max_format": 121.0,
 		"description": "Adds custom paintings and sounds to the game. V1.4"
 	}
