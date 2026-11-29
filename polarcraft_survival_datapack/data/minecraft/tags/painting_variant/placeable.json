@@ -1,16 +1,23 @@
 {
   "values": [
-    "polarcraft:portrait_brancochip",
-    "polarcraft:portrait_justchris",
-    "polarcraft:portrait_gerrie",
-    "polarcraft:portrait_terrorpanda",
+    "polarcraft:2026_11_29_base",
 	"polarcraft:brancochip_spyglass",
-	"polarcraft:justchris_spyglass",
-	"polarcraft:gerrie_spyglass",
+	"polarcraft:castle_base",
+	"polarcraft:castle_base_2",
+	"polarcraft:chorus_fruit_farm",
+	"polarcraft:christmas_tree",
 	"polarcraft:daboys",
 	"polarcraft:family",
-	"polarcraft:castle_base",
-	"polarcraft:christmas_tree",
+	"polarcraft:gerrie_camp",
+	"polarcraft:gerrie_spyglass",
+	"polarcraft:justchris_spyglass",
 	"polarcraft:lighthouse"
+    "polarcraft:portrait_brancochip",
+    "polarcraft:portrait_gerrie",
+    "polarcraft:portrait_justchris",
+    "polarcraft:portrait_terrorpanda",
+    "polarcraft:viking_settlement",
+    "polarcraft:villager_with_sheep",
+    "polarcraft:warden_mansion",
   ]
 }
