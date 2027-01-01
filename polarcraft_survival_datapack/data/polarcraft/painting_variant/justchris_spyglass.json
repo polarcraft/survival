@@ -2,6 +2,25 @@
 	"asset_id": "polarcraft:justchris_spyglass",
 	"height": 3,
 	"width": 4,
-	"author": "Polarcraft",
-	"title": "just_chris - Spyglass"
+    "author": {
+        "bold": true,
+        "shadow_color": 4281479730,
+        "text": "",
+        "extra": [
+            {"color": "#36B2A4", "text": "P"},
+            {"color": "#43B8A8", "text": "o"},
+            {"color": "#50BDAB", "text": "l"},
+            {"color": "#5CC3AF", "text": "a"},
+            {"color": "#69C9B2", "text": "r"},
+            {"color": "#76CEB6", "text": "c"},
+            {"color": "#83D4B9", "text": "r"},
+            {"color": "#8FDABD", "text": "a"},
+            {"color": "#9CDFC0", "text": "f"},
+            {"color": "#A9E5C4", "text": "t"}
+        ]
+    },
+    "title": {
+		"color": "#FFC800",
+		"text": "just_chris - Spyglass"
+	}
 }
